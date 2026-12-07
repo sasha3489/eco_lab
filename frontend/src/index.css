@@ -1,0 +1,307 @@
+:root {
+  --bg-main: #f4f7f5;
+  --bg-card: #ffffff;
+  --bg-soft: #eef4f1;
+  --border-soft: #dce7e1;
+  --text-main: #2c3a35;
+  --text-muted: #647770;
+  --accent-mint: #5b9a8b;
+  --accent-mint-hover: #498274;
+  --accent-mint-light: #e2f0eb;
+  --accent-lavender: #7c83bc;
+  --accent-lavender-light: #eceefe;
+  --accent-rose: #d97b84;
+  --accent-rose-light: #fcebec;
+  --accent-amber-light: #fef4dc;
+  --accent-amber-text: #8a6418;
+  --shadow-soft: 0 8px 24px rgba(44, 58, 53, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: linear-gradient(180deg, #f2f6f4 0%, #f7f5fa 100%);
+  color: var(--text-main);
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+/* Верхнє меню перемикання сторінок */
+nav,
+.top-nav {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1.25rem 1rem 0.5rem;
+}
+
+nav button,
+.top-nav button {
+  background: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border-soft);
+  border-radius: 999px;
+  padding: 0.55rem 1.35rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(44, 58, 53, 0.04);
+}
+
+nav button:hover,
+.top-nav button:hover {
+  background: var(--accent-mint-light);
+  border-color: var(--accent-mint);
+}
+
+nav button.active,
+.top-nav button.active {
+  background: var(--accent-mint);
+  color: #ffffff;
+  border-color: var(--accent-mint);
+  box-shadow: 0 4px 12px rgba(91, 154, 139, 0.28);
+}
+
+/* Основний контейнер сторінок */
+.container,
+#root > div > div {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem 3rem;
+}
+
+.header {
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: #24332e;
+  margin: 0 0 0.35rem;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #2c3e38;
+  margin: 0 0 1rem;
+}
+
+h3 {
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: #344942;
+  margin: 0 0 0.85rem;
+}
+
+p {
+  color: var(--text-muted);
+  margin: 0 0 1rem;
+}
+
+/* Пастельні картки */
+.card,
+.pastel-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 16px;
+  padding: 1.4rem 1.6rem;
+  margin-bottom: 1.35rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.controls,
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.controls {
+  justify-content: flex-start;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+input[type='text'],
+input[type='number'],
+input:not([type='checkbox']),
+select {
+  background: #f9fbfa;
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  padding: 0.55rem 0.85rem;
+  font-size: 0.94rem;
+  color: var(--text-main);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+input:focus,
+select:focus {
+  background: #ffffff;
+  border-color: var(--accent-mint);
+  box-shadow: 0 0 0 3px rgba(91, 154, 139, 0.16);
+}
+
+button {
+  background: var(--accent-mint);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.93rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover:not(:disabled) {
+  background: var(--accent-mint-hover);
+}
+
+button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.note {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  background: var(--bg-soft);
+  padding: 0.45rem 0.85rem;
+  border-radius: 10px;
+}
+
+/* Таблиці */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 0.5rem;
+  font-size: 0.92rem;
+}
+
+thead th {
+  background: var(--bg-soft);
+  color: #3b4f48;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.75rem 0.9rem;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+thead th:first-child {
+  border-top-left-radius: 10px;
+}
+
+thead th:last-child {
+  border-top-right-radius: 10px;
+}
+
+tbody td {
+  padding: 0.75rem 0.9rem;
+  border-bottom: 1px solid #edf3ef;
+  color: var(--text-main);
+}
+
+tbody tr:hover {
+  background: #f8fbf9;
+}
+
+/* Бейджі статусів у пастельних кольорах */
+.badge {
+  display: inline-block;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.status-good {
+  background: #dff3e8;
+  color: #276749;
+}
+
+.status-moderate {
+  background: var(--accent-amber-light);
+  color: var(--accent-amber-text);
+}
+
+.status-high {
+  background: var(--accent-rose-light);
+  color: #9b2c38;
+}
+
+/* Кнопки дій у журналі */
+.actions-cell {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.btn-edit {
+  background: var(--accent-lavender-light);
+  color: #464e8a;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.85rem;
+}
+
+.btn-edit:hover {
+  background: #dfe3fc;
+}
+
+.btn-delete {
+  background: var(--accent-rose-light);
+  color: #9b2c38;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.85rem;
+}
+
+.btn-delete:hover {
+  background: #f8d7da;
+}
+
+.btn-secondary {
+  background: #eef2f0;
+  color: var(--text-main);
+}
+
+.btn-secondary:hover {
+  background: #e1e8e4;
+}
+
+/* Повідомлення про помилку та завантаження */
+.error-banner {
+  background: var(--accent-rose-light);
+  color: #8f2632;
+  border: 1px solid #f3c6cb;
+  border-radius: 12px;
+  padding: 0.85rem 1.1rem;
+  margin-bottom: 1rem;
+  font-size: 0.92rem;
+}
+
+.loading {
+  color: var(--accent-mint);
+  font-weight: 600;
+}

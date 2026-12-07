@@ -1,0 +1,27 @@
+/* Стилі сторінки станції (ЛР 3). Підключається з App.jsx разом з index.css */
+.tabs { display: flex; gap: 8px; max-width: 1100px; margin: 0 auto; padding: 16px 16px 0; }
+.tab { border: 1px solid #cbd5e1; background: #fff; padding: 8px 16px; border-radius: 8px; cursor: pointer; font-size: 0.95rem; }
+.tab-active { background: #2563eb; color: #fff; border-color: #2563eb; }
+
+.container.wide { max-width: 1100px; }
+.controls { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; }
+.controls label { display: flex; flex-direction: column; gap: 4px; font-size: 0.85rem; color: #475569; }
+.controls select, .controls input, .toolbar select { padding: 8px 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.95rem; }
+
+.aqi-block { display: flex; flex-direction: column; gap: 12px; }
+.aqi-plate { display: flex; flex-direction: column; gap: 2px; padding: 18px 22px; border-radius: 12px; width: fit-content; min-width: 260px; }
+.aqi-label { font-size: 0.85rem; opacity: 0.85; }
+.aqi-name { font-size: 1.8rem; }
+.aqi-time { font-size: 0.8rem; opacity: 0.85; }
+.aqi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border: 2px solid #cbd5e1; border-radius: 999px; font-size: 0.85rem; background: #fff; }
+.chip-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+.data-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.data-table th, .data-table td { padding: 8px 10px; border-bottom: 1px solid #e2e8f0; text-align: left; white-space: nowrap; }
+.data-table th { background: #f8fafc; font-weight: 600; }
+.unit { color: #64748b; font-size: 0.8rem; }
+.subhead { margin: 20px 0 8px; font-size: 1.05rem; }
+.note { color: #475569; font-size: 0.9rem; }
+.note.small { font-size: 0.8rem; color: #64748b; margin-top: 6px; }
+.chart-box { width: 100%; }

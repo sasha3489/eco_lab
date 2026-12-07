@@ -1,0 +1,72 @@
+{
+  "version": "2026-01-01",
+  "min_wage": {
+    "value": 8647,
+    "multiplier": 1.1,
+    "source": "Закон про Держбюджет на 2026 рік; Наказ Мінекоенерго від 28.04.2020 № 277, ф. (16)",
+    "valid_from": "2026-01-01"
+  },
+  "pollutants": {
+    "NO2": {
+      "name": "Діоксид азоту",
+      "gdk_sd_mg_m3": 0.04,
+      "no_gdk": false,
+      "multiplier_10": false,
+      "source": "Наказ МОЗ від 14.01.2020 № 52; Наказ Мінекоенерго № 277, п. 3 розд. III",
+      "valid_from": "2020-04-28"
+    },
+    "SO2": {
+      "name": "Діоксид сірки",
+      "gdk_sd_mg_m3": 0.05,
+      "no_gdk": false,
+      "multiplier_10": false,
+      "source": "Наказ МОЗ від 14.01.2020 № 52; Наказ Мінекоенерго № 277, п. 3 розд. III",
+      "valid_from": "2020-04-28"
+    },
+    "CO": {
+      "name": "Оксид вуглецю",
+      "gdk_sd_mg_m3": 3.0,
+      "no_gdk": false,
+      "multiplier_10": true,
+      "source": "Наказ МОЗ від 14.01.2020 № 52; Наказ Мінекоенерго № 277, п. 3.2 розд. III",
+      "valid_from": "2020-04-28"
+    },
+    "PM2.5": {
+      "name": "Тверді частинки PM2.5",
+      "gdk_sd_mg_m3": 0.025,
+      "no_gdk": false,
+      "multiplier_10": false,
+      "source": "Порядок КМУ № 827; Наказ Мінекоенерго № 277, п. 3 розд. III",
+      "valid_from": "2020-04-28"
+    },
+    "PM10": {
+      "name": "Тверді частинки PM10",
+      "gdk_sd_mg_m3": 0.05,
+      "no_gdk": false,
+      "multiplier_10": false,
+      "source": "Порядок КМУ № 827; Наказ Мінекоенерго № 277, п. 3 розд. III",
+      "valid_from": "2020-04-28"
+    },
+    "UNKNOWN_SUBSTANCE": {
+      "name": "Речовина без встановлених ГДК/ОБРВ",
+      "gdk_sd_mg_m3": null,
+      "no_gdk": true,
+      "multiplier_10": false,
+      "source": "Наказ Мінекоенерго № 277, п. 3.3 розд. III (Ai = 500)",
+      "valid_from": "2020-04-28"
+    }
+  },
+  "k_nas": [
+    { "max_pop": 50000, "value": 1.0, "source": "Наказ № 277, Додаток 1", "valid_from": "2020-04-28" },
+    { "max_pop": 100000, "value": 1.2, "source": "Наказ № 277, Додаток 1", "valid_from": "2020-04-28" },
+    { "max_pop": 250000, "value": 1.35, "source": "Наказ № 277, Додаток 1", "valid_from": "2020-04-28" },
+    { "max_pop": 500000, "value": 1.5, "source": "Наказ № 277, Додаток 1", "valid_from": "2020-04-28" },
+    { "max_pop": 1000000, "value": 1.65, "source": "Наказ № 277, Додаток 1", "valid_from": "2020-04-28" },
+    { "max_pop": null, "value": 1.8, "source": "Наказ № 277, Додаток 1", "valid_from": "2020-04-28" }
+  ],
+  "k_f": {
+    "resort": { "value": 1.65, "source": "Наказ № 277, Додаток 2", "valid_from": "2020-04-28" },
+    "industrial": { "value": 1.25, "source": "Наказ № 277, Додаток 2", "valid_from": "2020-04-28" },
+    "residential": { "value": 1.0, "source": "Наказ № 277, Додаток 2", "valid_from": "2020-04-28" }
+  }
+}
